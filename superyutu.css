@@ -1,0 +1,174 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0px 5px 0px 0px;
+  font-family: Roboto, sans-serif;
+}
+
+body{
+  background-color: #0F0F0F;
+  color: white;
+}
+
+header{
+  position: sticky;
+}
+
+#topnav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logotipo{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+div.logotipo>img.raya{
+  width: 25px;
+}
+
+div.logotipo>img.logo{
+  width: 100px;
+}
+
+.navegacion{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.navegacion>form{
+  border: 1px solid #ddd;
+  height: 35px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  display: flex;
+  border-radius: 40px;
+  color: white;
+}
+.navegacion>form>input{
+  border-bottom-left-radius: 40px;
+  border-top-left-radius: 40px;
+  width: 500px;
+  padding: 10px;
+  border: none;
+  margin: 0;
+  background: none;
+  color: white;
+}
+
+.navegacion>form>button{
+  background: #272727;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  border: none;
+}
+
+.navegacion>img{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #272727;
+  align-items: center;
+  justify-content: center;
+}
+
+.navegacion>img:hover{
+  background-color: #ddd;
+}
+
+.interaccion{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+img.campana{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+#principal{
+  height: calc(100vh-70px);
+  display: flex;
+  overflow: hidden;
+}
+
+.sidebar{
+  height: 100%;
+  width: 30px;
+  padding: 10px 0px;
+}
+
+.sidebar>.lateral{
+  padding: 10px 0px;
+}
+
+.sidebar>.lateral:hover{
+  background-color: #ddd;
+}
+
+#undernav{
+  padding: 12px 0px;
+}
+
+#undernav>span{
+  height: 100%;
+  width: 50px;
+  margin: 0px 0px 0px 15px;
+  background-color: #272727;
+  border-radius: 10px;
+  border: 1px;
+  padding: 5px 5px;
+  cursor: pointer;
+}
+
+#undernav>span:hover{
+  background-color: #ddd;
+}
+
+#grilla_video{
+  width: 100%;
+  height: 100%;
+  padding: 15px 25px;
+  border-top: 1px;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid
+
+}
+
+#grilla_video>.video{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px;
+  justify-content: space-around;
+}
+
+.miniatura{
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.miniatura>img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+}
+
+.perfil>img{
+  object-fit: cover;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
